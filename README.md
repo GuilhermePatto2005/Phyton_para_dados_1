@@ -1,2 +1,2 @@
 # Phyton_para_dados_1
-Atividades inicias de phyton
+Atividades iniciais de phyton
